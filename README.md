@@ -10,7 +10,7 @@ This project is a Polymarket Copy Trading Bot that allows users to automatically
 
 ## Installation
 1. Install latest version of Node.js and npm
-2. Navigate to the project directory:
+2. Navigate to the project
     ```bash
     cd polymarket_copy_trading_bot
     ```

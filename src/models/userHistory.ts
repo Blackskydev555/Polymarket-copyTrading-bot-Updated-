@@ -5,8 +5,6 @@ const positionSchema = new Schema({
         type: Schema.Types.ObjectId,
         required: true,
         auto: true,
-    },
-    proxyWallet: { type: String, required: false },
     asset: { type: String, required: false },
     conditionId: { type: String, required: false },
     size: { type: Number, required: false },
